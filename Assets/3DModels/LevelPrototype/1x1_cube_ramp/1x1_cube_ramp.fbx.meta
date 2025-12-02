@@ -8,17 +8,17 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Material
-    second: {fileID: 2100000, guid: 103ebec67d9c8474bafbed9272c8aad5, type: 2}
+    second: {fileID: 2100000, guid: 3c4f28af01a0b7a4a8f12de18c4842dc, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: ground
-    second: {fileID: 2100000, guid: 49efaf1dca9419f4ca92d0ecfe43a9f3, type: 2}
+    second: {fileID: 2100000, guid: 008d074a3a499f24b90e383e48a6475d, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: wall
-    second: {fileID: 2100000, guid: 118db55544ede8a4c983bc5b857411f8, type: 2}
+    second: {fileID: 2100000, guid: 3caba390a25f2f94dbe606fdddb7b168, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -70,7 +70,7 @@ ModelImporter:
     skinWeightsMode: 0
     maxBonesPerVertex: 4
     minBoneWeight: 0.001
-    optimizeBones: 1
+    optimizeBones: 0
     meshOptimizationFlags: -1
     indexFormat: 0
     secondaryUVAngleDistortion: 8
@@ -91,7 +91,7 @@ ModelImporter:
     blendShapeNormalImportMode: 1
     normalSmoothingSource: 0
   referencedClips: []
-  importAnimation: 1
+  importAnimation: 0
   humanDescription:
     serializedVersion: 3
     human: []
