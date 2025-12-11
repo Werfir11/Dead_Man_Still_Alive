@@ -149,8 +149,8 @@ GameObject:
   - component: {fileID: 8295965547374281008}
   - component: {fileID: 5589065629977026860}
   - component: {fileID: 8610324752402484576}
-  - component: {fileID: 7216927675569592722}
-  - component: {fileID: 8024970163156329566}
+  - component: {fileID: 339579949248446575}
+  - component: {fileID: 1745430184617949404}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -251,7 +251,7 @@ CapsuleCollider:
   m_Height: 2
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &7216927675569592722
+--- !u!114 &339579949248446575
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -260,43 +260,68 @@ MonoBehaviour:
   m_GameObject: {fileID: 4837654689236927136}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 05d2a22ecc5d6a544a4d41a897cc496e, type: 3}
+  m_Script: {fileID: 11500000, guid: 35a52ab0ffa90814bbbb3fe49a0b01ed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  char_ctrl: {fileID: 8024970163156329566}
-  rb: {fileID: 0}
-  speed: 10
-  jump_height: 5
-  gravity_value: -30
+  maxSpeed: 15
+  speedMultiplier: 2
+  jumpForce: 30
+  extraJumpCount: 1
+  currSpeed: 0
+  wallSlideSpeed: 0
+  speedDamping: 1.8
+  velocity: {x: 0, y: 0}
+  inputHorizontal: 0
+  gravityScale: 5
+  slipperyForce: 0.9
+  movementEnabled: 1
+  jumpEnabled: 1
+  gravityMultiplierEnabled: 1
+  facingRight: 1
+  rb: {fileID: 1745430184617949404}
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
+  wallLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  slipperyLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  playerTransform: {fileID: 6509661451190065547}
+  playerCollider: {fileID: 8610324752402484576}
   groundCheck: {fileID: 113665059857031715}
---- !u!143 &8024970163156329566
-CharacterController:
+  ceilingCheck: {fileID: 0}
+  leftCollisionCheck: {fileID: 0}
+  rightCollisionCheck: {fileID: 0}
+  time: 0
+--- !u!54 &1745430184617949404
+Rigidbody:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4837654689236927136}
-  m_Material: {fileID: 0}
+  serializedVersion: 4
+  m_Mass: 3
+  m_Drag: 0
+  m_AngularDrag: 0
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Height: 2
-  m_Radius: 0.5
-  m_SlopeLimit: 45
-  m_StepOffset: 0.3
-  m_SkinWidth: 0.0001
-  m_MinMoveDistance: 0.001
-  m_Center: {x: 0, y: 0, z: 0}
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 1
+  m_Constraints: 120
+  m_CollisionDetection: 1
 --- !u!1 &8272253401230625579
 GameObject:
   m_ObjectHideFlags: 0
